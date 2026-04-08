@@ -1,0 +1,15 @@
+.next
+node_modules
+.env.local
+dist
+coverage
+.sanity
+.next-dev.log
+.next-dev.err.log
+.sanity-dev.log
+.sanity-dev.err.log
+Xpocareers Website Information.docx
+sanity/schemaTypes/
+sanity/seed.ts
+sanity.config.ts
+public/xpocareers-logo.svg
